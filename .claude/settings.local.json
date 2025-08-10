@@ -1,0 +1,85 @@
+{
+  "permissions": {
+    "allow": [
+      // File exploration and management
+      "Bash(grep:*)",
+      "Bash(ls:*)", 
+      "Bash(find:*)",
+      "Bash(tree:*)",
+      "Bash(cat:*)",
+      "Bash(dir)",
+      "Bash(mv:*)",
+      "Bash(cp:*)",
+      "Bash(copy:*)",
+      "Bash(xcopy:*)",
+      "Bash(robocopy:*)",
+      "Bash(mkdir:*)",
+      "Bash(touch:*)",
+      "Bash(rm:*)",
+      "Bash(rmdir:*)",
+      
+      // .NET development commands
+      "Bash(dotnet new:*)",
+      "Bash(dotnet add:*)",
+      "Bash(dotnet add reference:*)",
+      "Bash(dotnet build:*)",
+      "Bash(dotnet test:*)",
+      "Bash(dotnet run:*)",
+      "Bash(dotnet clean:*)",
+      "Bash(dotnet restore:*)",
+      "Bash(dotnet format:*)",
+      "Bash(dotnet pack:*)",
+      "Bash(dotnet publish:*)",
+      "Bash(csc:*)",
+      
+      // Git operations for repository exploration
+      "Bash(git status)",
+      "Bash(git log:*)",
+      "Bash(git branch:*)",
+      "Bash(git diff:*)",
+      
+      // PowerShell for Windows-specific operations
+      "Bash(powershell:*)",
+      
+      // Testing and API validation
+      "Bash(curl:*)",
+      
+      // Code quality tools
+      "Bash(ruff:*)",
+      "Bash(ruff check:*)",
+      "Bash(pytest:*)",
+      "Bash(python:*)",
+      "Bash(python -m pytest:*)",
+      "Bash(python3 -m pytest:*)",
+      
+      // Research domains - Official documentation
+      "WebFetch(domain:docs.microsoft.com)",
+      "WebFetch(domain:learn.microsoft.com)",
+      "WebFetch(domain:docs.anthropic.com)",
+      "WebFetch(domain:developer.apple.com)",
+      "WebFetch(domain:developer.android.com)",
+      
+      // Research domains - Package and code repositories
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:nuget.org)",
+      
+      // Research domains - Community knowledge
+      "WebFetch(domain:stackoverflow.com)",
+      "WebFetch(domain:reddit.com)",
+      "WebFetch(domain:medium.com)",
+      "WebFetch(domain:dev.to)",
+      
+      // Research domains - Developer blogs and tutorials
+      "WebFetch(domain:montemagno.com)",
+      "WebFetch(domain:www.philschmid.de)",
+      "WebFetch(domain:blog.xamarin.com)",
+      "WebFetch(domain:devblogs.microsoft.com)",
+      
+      // Research domains - Technology-specific
+      "WebFetch(domain:revenuecat.com)",
+      "WebFetch(domain:firebase.google.com)",
+      "WebFetch(domain:azure.microsoft.com)"
+    ],
+    "deny": []
+  }
+}
