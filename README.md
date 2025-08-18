@@ -1,9 +1,9 @@
-# Collaborative Research & Planning System
+# Senior Architect Research & Planning System
 
-Transform Claude Code into your personal research buddy and planning partner for production-level coding projects. Instead of generating complex PRPs that are hard to follow, this system collaborates with you to understand requirements, research solutions, and create human-friendly implementation plans.
+Transform Claude Code into your personal senior architect and planning partner for production-level coding projects. Instead of filling out forms or generating overwhelming documentation, this system collaborates with you like an experienced architect - asking intelligent questions, researching solutions, and creating human-friendly implementation plans.
 
-> **From**: "Here's a 20-page academic document with every possible detail"  
-> **To**: "Let's research this together, discuss options, and create a plan you can actually follow"
+> **From**: "Fill out this form, then get a 20-page academic document"  
+> **To**: "Just tell me what you want to build, and let's figure out the best approach together"
 
 ## 🚀 Quick Start
 
@@ -12,161 +12,187 @@ Transform Claude Code into your personal research buddy and planning partner for
 git clone [your-repo-url]
 cd YourProject
 
-# 2. Create your feature request (now much simpler!)
-# Edit INITIAL.md with what you want to build
-
-# 3. Start collaborative planning
+# 2. Just describe what you want to build!
 # In Claude Code, run:
-/generate-prp INITIAL.md
+/brainstorm Add Apple App Store subscriptions to my MAUI app
+/brainstorm Build OAuth authentication for my ASP.NET API
+/brainstorm Refactor my React app to use TypeScript
 
-# 4. Engage in collaborative discussion
-# Claude will research, ask questions, and brainstorm with you
+# 3. Engage in collaborative discovery
+# Claude will research, ask intelligent questions, and brainstorm with you
 
-# 5. Get your human-friendly implementation plan
-# Follow the step-by-step guide, using Claude/LLMs for individual coding tasks
+# 4. Get your personalized implementation plan
+# Follow the step-by-step guide with custom context prompts for LLM assistance
 ```
 
 ## 🎯 How This System Works
 
-### 1. Simple Request Creation
-Create an `INITIAL.md` file with your request - much simpler than before:
+### 1. Natural Request Creation
+Just describe what you want to build in plain English:
 
-```markdown
-## What I Want to Build
-Add Apple App Store subscriptions to my MAUI app
-
-## My Project Context
-Project Location: C:\MyApp\
-Technology Stack: .NET 9 MAUI
-My Experience Level: Intermediate with MAUI, beginner with in-app purchases
-
-## Key Files to Reference
-- MainPage.xaml.cs - Current message limit logic
-- UserSession.cs - Session management patterns
-
-## Requirements & Constraints
-Must Have: Two subscription tiers, work on both iOS and Android
-Can't Break: Existing user session and message counting
-Timeline: Next 2 weeks
+```bash
+/brainstorm "Add real-time notifications to my React app"
+/brainstorm "Build a REST API with clean architecture"
+/brainstorm "Add payment processing to my e-commerce site"
 ```
 
-### 2. Collaborative Research & Discussion
-Claude becomes your research buddy:
+No forms to fill out, no templates to complete - just natural conversation.
 
-- **Researches** official documentation and current best practices
-- **Presents findings** in plain English with options
-- **Asks intelligent questions** based on research: "I found 3 approaches: A, B, C. Based on your existing code, I think B works best because..."
-- **Discusses trade-offs** and gets your input on preferences
-- **Adapts the conversation** - simple tasks get quick clarification, complex projects get extended brainstorming
+### 2. Senior Architect Discovery Process
+Claude becomes your senior architect research buddy:
 
-### 3. Human-Friendly Implementation Plan
-After discussion, you get a plan that's actually easy to follow:
+- **Does upfront research** on current best practices and ecosystem changes
+- **Asks intelligent, research-informed questions**: "I see [technology] just released v2.0 with breaking changes. Are you using v1.x or can we upgrade?"
+- **Adapts questioning based on your answers**: Simple projects get quick clarification, complex ones get extended discovery
+- **Researches mid-conversation** when your answers reveal new requirements
+- **Presents options with trade-offs**: "There's a quick approach and a robust long-term approach. What's your timeline?"
+
+### 3. Collaborative Planning & Custom Context
+After understanding your specific situation, you get:
 
 ```markdown
-## What We're Building
-[Clear explanation of the agreed approach]
+## Implementation Roadmap
+[Step-by-step plan tailored to your experience level and constraints]
 
-## Phase 1: Foundation Setup (2-3 hours)
-1. Install required packages
-   Ask Claude to help: "Generate the package.json updates for these specific packages"
-   ✅ Verification: Project builds without errors
+## Custom Context Prompt for LLM Assistance
+[Ready-to-use prompt that captures your project context, so you never have to re-explain your setup]
 
-2. Set up basic configuration
-   Ask Claude to help: "Write the config code following my existing patterns in UserSession.cs"
-   ✅ Verification: Configuration loads properly
+When working on individual steps, copy this prompt + the specific step 
+to get optimal results from any coding LLM.
 ```
 
-## 🔄 The New Workflow
+## 🔄 The Senior Architect Workflow
 
-### Research-First Approach
-- Claude researches current best practices and ecosystem state
-- Identifies deprecated approaches and modern alternatives
-- Finds platform-specific requirements (like Google Play Billing Library 7.0+)
-- Curates 3-5 essential resources (not 20+)
+### Dynamic Discovery Approach
+- **Claude researches** current ecosystem state and best practices first
+- **Asks context-aware questions** based on research findings and your specific request
+- **Adapts conversation length** - simple tasks get quick clarification, complex projects get extended brainstorming
+- **Researches dynamically** when your answers reveal new constraints or opportunities
 
-### Intelligent Discussion
-- **Simple tasks**: "Quick question about your preference for X vs Y..."
-- **Medium complexity**: "Let's discuss a few options I found..."
-- **Complex projects**: Extended collaborative planning session
+### Intelligent Questioning Examples
+- **Research-Informed**: "I found 3 approaches for MAUI subscriptions. RevenueCat looks best for your setup because [research reason]. Thoughts?"
+- **Context-Aware**: "Your existing code uses pattern X for similar features. Should we follow that or modernize to pattern Y?"
+- **Experience-Calibrated**: "What's your experience with OAuth? This affects how detailed our implementation steps should be."
+- **Trade-Off Focused**: "There's a 2-day quick solution and a 1-week robust solution. What's your preference?"
 
-### Actionable Planning
-- Step-by-step guides YOU can follow
+### Personalized Planning
+- Step-by-step guides YOU can follow (not just LLM instructions)
+- **Custom context prompts** that capture your specific project setup
 - Clear verification criteria for each step
-- Integration points for LLM coding assistance
 - Realistic time estimates based on your experience level
+- Integration points for LLM coding assistance
 
-## 📊 What's Different From Before
+## 📊 What's Different From Traditional Approaches
 
-| Old Approach | New Collaborative Approach |
-|-------------|---------------------------|
-| Dense 20-page academic PRP | Conversational plan you can actually follow |
-| Information dump without context | Curated resources with explanation of relevance |
-| Generic solutions | Solutions tailored to your project and experience |
-| No discussion or clarification | Intelligent back-and-forth based on research |
-| Hard to know where to start | Clear phases with verification checkpoints |
-| LLM-oriented instructions | Human-oriented with LLM integration points |
+| Traditional Approach | Senior Architect Approach |
+|---------------------|---------------------------|
+| Fill out detailed forms upfront | Natural conversation that adapts |
+| Generic solutions for everyone | Solutions tailored to your specific context |
+| Static templates with predefined questions | Dynamic questioning based on research |
+| Information dump without context | Curated insights with explanation of relevance |
+| LLM-oriented technical instructions | Human-oriented plans with LLM integration points |
+| No discussion or trade-off analysis | Collaborative decision-making process |
 
 ## 🎪 Example Interaction Flow
 
-**You**: "Help me add subscription payments to my MAUI app"
+**You**: `/brainstorm Add subscriptions to my MAUI app`
 
-**Claude**: *researches App Store requirements, Google Play Billing Library updates, MAUI integration options*
+**Claude**: 
+*researches MAUI subscription options, App Store requirements, recent ecosystem changes*
+*checks Context/ folder for any relevant files*
 
-**Claude**: "I've researched the current landscape for MAUI in-app purchases. There have been major changes in 2025 - Google requires Billing Library 7.0+ now and the old Plugin.InAppBilling is deprecated. I found 3 viable approaches:
-1. RevenueCat (easiest, community-maintained MAUI wrapper)
-2. Native platform integration (more work, full control)
-3. Hybrid approach (RevenueCat + custom for advanced features)
+"I understand you want to add subscriptions to your MAUI app. I've researched the current landscape - there have been major changes in 2025 with Google requiring Billing Library 7.0+ and several packages being deprecated.
 
-Based on your existing code patterns and intermediate MAUI experience, I'm leaning toward approach 1 with a fallback plan. What's your timeline and how important is having full control vs getting it working quickly?"
+I also see you have some files in your Context/ folder. Are any of those relevant to this subscription feature?
 
-**You**: "I need it working in 2 weeks, so let's go with the easier approach"
+Before I recommend an approach, I need to understand your specific situation:
 
-**Claude**: *researches RevenueCat MAUI implementation, App Store setup requirements*
+1. Do you have existing code I should examine? (local folder path)
+2. What's your experience level with in-app purchases?
+3. Do you need iOS-only, Android-only, or both platforms?
+4. Any existing user management or subscription logic I should know about?
 
-**Claude**: "Perfect. Let me research the specific RevenueCat setup for MAUI... *[continues discussion and research]* ...Alright, here's our plan: [generates human-friendly implementation guide]"
+Based on my research, I'm leaning toward RevenueCat for your situation, but let me understand your constraints first..."
 
-## 📁 System Structure
+**You**: *answers questions about your specific project*
+
+**Claude**: 
+*continues dynamic questioning and research based on your answers*
+
+"Perfect! Based on our conversation, here's what we'll build... *[generates personalized plan with custom context prompt]*"
+
+## 📁 System Architecture
 
 ```
 YourProject/
-├── .claude/                          # Claude Code support
+├── .claude/                          # Claude Code configuration
 │   ├── commands/
-│   │   └── generate-prp.md          # Interactive research & planning command
-│   └── settings.local.json          # Permissions
+│   │   └── generate-prp.md          # Dynamic discovery & planning command
+│   └── settings.local.json          # Research permissions
+├── Context/                          # Additional context files for requests
+│   ├── database_schema.sql          # Database structure
+│   ├── example_data.json            # Sample data
+│   ├── code_snippets.cs             # Relevant code examples
+│   └── requirements_doc.md          # Related documentation
 ├── PRPs/
 │   ├── templates/
-│   │   └── human_friendly_prp.md    # Human-friendly PRP template
-│   └── [feature-name]-plan.md       # Your generated implementation plans
-├── CLAUDE.md                        # Research buddy instructions
-├── INITIAL.md                       # Your feature request (simplified)
-└── README.md                        # This file
+│   │   └── human_friendly_prp.md    # Human-oriented PRP template
+│   └── [feature-name]-plan.md       # Your personalized implementation plans
+├── CLAUDE.md                        # Senior architect instructions
+├── README.md                        # This file
+└── [INITIAL.md]                     # (Deprecated - no longer needed)
 ```
 
-## 🛠️ Customization
+## 🛠️ Customization Options
 
 ### Adapt to Your Communication Style
 Edit `CLAUDE.md` to adjust:
-- How much discussion you prefer for different types of tasks
+- How much discovery conversation you prefer for different project types
 - Your preferred explanation style (more technical vs more conversational)
-- Specific technologies or patterns you want prioritized
+- Specific technologies or architectural patterns you want prioritized
 
-### Project-Specific Patterns
-The system learns your existing code patterns and follows them unless there's a compelling reason to modernize.
+### Project-Specific Intelligence
+The system automatically:
+- Learns your existing code patterns and follows them
+- Adapts questioning based on your experience level
+- Researches your specific technology stack requirements
+- Creates custom context prompts for your project setup
 
 ## ✅ Success Metrics
 
 You'll know this is working when:
-- [ ] The planning discussion feels natural and helpful
+- [ ] The discovery conversation feels natural and insightful
+- [ ] Claude asks questions you hadn't thought of but should have
 - [ ] You understand the approach and feel confident about implementation
-- [ ] The generated plan is easy to follow step-by-step
-- [ ] You know exactly when and how to ask LLMs for coding help
+- [ ] The plan is easy to follow with clear next steps
+- [ ] The custom context prompt eliminates re-explaining your project to LLMs
 - [ ] Implementation goes smoothly without major surprises
+
+## 🔧 Advanced Features
+
+### Research-Driven Questioning
+- Claude researches before asking questions, making them more intelligent and relevant
+- Mid-conversation research when your answers reveal new requirements
+- Validation research to confirm chosen approaches work with your constraints
+
+### Dynamic Conversation Flow
+- **Simple requests**: 3-4 targeted questions
+- **Medium complexity**: Extended discovery with research breaks
+- **Complex projects**: Multi-round collaborative architecture sessions
+
+### Custom Context Generation
+Every plan includes a reusable prompt template that captures:
+- Your specific tech stack and versions
+- Experience level and coding preferences
+- Existing code patterns and constraints
+- The approach you collaboratively decided on
 
 ## 🔗 Resources
 
 - [Claude Code Documentation](https://docs.anthropic.com/en/docs/claude-code)
-- [Context Engineering Best Practices](https://www.anthropic.com/news/context-engineering)
+- [Context Engineering Best Practices](https://blog.langchain.com/context-engineering-for-agents/)
+- [Anthropic Prompt Engineering Guide](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
 
 ---
 
-**The Goal**: Turn Claude Code into your ideal coding research buddy - someone who does thorough research, asks smart questions, understands your project context, and creates plans you can actually follow.
+**The Goal**: Turn Claude Code into your ideal senior architect research buddy - someone who asks smart questions, does thorough research, understands your specific context, and creates plans you can confidently execute step-by-step.
